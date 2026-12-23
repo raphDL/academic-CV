@@ -1,0 +1,120 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[top=1.5cm,bottom=1.5cm,left=1.8cm,right=1.8cm]{geometry}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+\titleformat{\section}{\large\bfseries\color{black!80}}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+\titleformat{\subsection}{\normalsize\bfseries\itshape}{}{0em}{}
+\titlespacing*{\subsection}{0pt}{6pt}{3pt}
+
+\setlist[itemize]{leftmargin=1.4em,itemsep=2pt,topsep=2pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=2.4em,itemsep=4pt,topsep=2pt,parsep=0pt}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcommand{\placeholder}[1]{\textcolor{black!55}{[#1]}}
+\newcommand{\cventry}[4]{\begin{tabularx}{\textwidth}{@{}L r@{}}\textbf{#1} & #2 \\ #3 & #4\end{tabularx}\vspace{3pt}}
+
+\begin{document}
+
+\begin{center}
+{\Huge\bfseries \placeholder{Your full name}}\\[6pt]
+\placeholder{Department or affiliation} \textbar\ \placeholder{Institution}\\[3pt]
+\placeholder{Street address} \textbar\ \placeholder{City, postal code, country}\\[3pt]
+\placeholder{Email} \textbar\ \placeholder{Phone} \textbar\ \placeholder{Website}\\
+\placeholder{ORCID} \textbar\ \placeholder{Google Scholar} \textbar\ \placeholder{GitHub}
+\end{center}
+
+\section{Research Interests}
+\placeholder{List three to five research areas, separated by commas.}
+
+\section{Education}
+\cventry{\placeholder{Ph.D. in field}}{\placeholder{Year--Year}}{\placeholder{University name}}{\placeholder{City, Country}}
+\begin{itemize}
+\item Dissertation: \placeholder{Dissertation title}
+\item Advisor: \placeholder{Advisor name}
+\end{itemize}
+\cventry{\placeholder{Master's degree in field}}{\placeholder{Year--Year}}{\placeholder{University name}}{\placeholder{City, Country}}
+\begin{itemize}
+\item Thesis: \placeholder{Thesis title}
+\item Advisor: \placeholder{Advisor name}
+\end{itemize}
+\cventry{\placeholder{Bachelor's degree in field}}{\placeholder{Year--Year}}{\placeholder{University name}}{\placeholder{City, Country}}
+
+\section{Academic Appointments}
+\cventry{\placeholder{Current position}}{\placeholder{Year--Present}}{\placeholder{Department and institution}}{\placeholder{City, Country}}
+\begin{itemize}
+\item \placeholder{Brief description of research, teaching, or administrative responsibilities.}
+\end{itemize}
+\cventry{\placeholder{Previous position}}{\placeholder{Year--Year}}{\placeholder{Department and institution}}{\placeholder{City, Country}}
+\begin{itemize}
+\item \placeholder{Brief description of responsibilities and achievements.}
+\end{itemize}
+
+\section{Publications}
+\subsection*{Journal Articles}
+\begin{enumerate}[label=[\arabic*]]
+\item \placeholder{Author names}. ``\placeholder{Article title},'' \textit{\placeholder{Journal name}} \placeholder{volume}(\placeholder{issue}), \placeholder{page range} (\placeholder{year}). \placeholder{DOI or URL}.
+\item \placeholder{Author names}. ``\placeholder{Article title},'' \textit{\placeholder{Journal name}} \placeholder{volume}(\placeholder{issue}), \placeholder{page range} (\placeholder{year}). \placeholder{DOI or URL}.
+\end{enumerate}
+
+\subsection*{Conference Papers}
+\begin{enumerate}[label=[\arabic*],resume]
+\item \placeholder{Author names}. ``\placeholder{Paper title},'' \textit{\placeholder{Conference proceedings}}, \placeholder{page range} (\placeholder{year}). \placeholder{DOI or URL}.
+\end{enumerate}
+
+\subsection*{Preprints and Works in Progress}
+\begin{itemize}
+\item \placeholder{Author names}. ``\placeholder{Manuscript title}.'' \placeholder{Repository or venue}, \placeholder{year}. \placeholder{Status and URL}.
+\end{itemize}
+
+\section{Presentations}
+\begin{itemize}
+\item \placeholder{Presentation title}, \placeholder{Conference or event}, \placeholder{Location} (\placeholder{Year}). \placeholder{Invited talk, contributed talk, or poster}.
+\item \placeholder{Presentation title}, \placeholder{Conference or event}, \placeholder{Location} (\placeholder{Year}). \placeholder{Invited talk, contributed talk, or poster}.
+\end{itemize}
+
+\section{Teaching Experience}
+\cventry{\placeholder{Course code and title}}{\placeholder{Term}}{\placeholder{Institution}}{\placeholder{Instructor or teaching assistant}}
+\begin{itemize}
+\item \placeholder{Optional description of responsibilities, enrollment, or evaluations.}
+\end{itemize}
+\cventry{\placeholder{Course code and title}}{\placeholder{Term}}{\placeholder{Institution}}{\placeholder{Instructor or teaching assistant}}
+
+\section{Awards and Honors}
+\cventry{\placeholder{Award or fellowship name}}{\placeholder{Year}}{\placeholder{Awarding organization}}{\placeholder{Location}}
+\cventry{\placeholder{Award or fellowship name}}{\placeholder{Year}}{\placeholder{Awarding organization}}{\placeholder{Location}}
+
+\section{Grants and Funding}
+\cventry{\placeholder{Grant or project title}}{\placeholder{Year--Year}}{\placeholder{Funding organization}}{\placeholder{Role}}
+\begin{itemize}
+\item \placeholder{Amount, project description, and collaborators, if applicable.}
+\end{itemize}
+
+\section{Academic Service}
+\begin{itemize}
+\item \placeholder{Reviewer for journals, conferences, or funding programs} (\placeholder{years}).
+\item \placeholder{Committee membership or other university service} (\placeholder{years}).
+\item \placeholder{Conference organization, session chairing, or outreach activity} (\placeholder{years}).
+\end{itemize}
+
+\section{Professional Memberships}
+\begin{itemize}
+\item \placeholder{Organization name} (\placeholder{years}).
+\end{itemize}
+
+\section{References}
+\placeholder{List references or state that they are available upon request.}
+
+\end{document}
