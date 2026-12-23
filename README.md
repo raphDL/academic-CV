@@ -1,15 +1,6 @@
 # Academic CV
 
-A customizable academic curriculum vitae written in LaTeX. The template is in [`cv.tex`](cv.tex) and uses standard packages compatible with pdfLaTeX.
-
-## Customize the CV
-
-1. Replace every `\placeholder{...}` value in `cv.tex` with your information.
-2. Remove sections and entries you do not need, and duplicate entries when you need more.
-3. Add publication links with `\href{https://doi.org/your-doi}{DOI or URL}`. The `hyperref` package is already loaded.
-4. Adjust the margin values in the `geometry` package options if you need more or less space.
-
-The bracketed placeholder text is intentionally visible in the PDF so unfinished content is easy to spot.
+The LaTeX source for Raphael Ferreira’s academic CV is in [`cv.tex`](cv.tex). It uses standard packages compatible with pdfLaTeX.
 
 ## Compile
 
@@ -28,16 +19,20 @@ pdflatex cv.tex
 
 The compiled document is written to `cv.pdf`. Run pdfLaTeX twice to resolve any cross-references you add.
 
+## Maintain the CV
+
+Edit `cv.tex` directly. In the publications list, `\cofirst` marks co-first authorship and `\cvauthor` formats Raphael Ferreira’s name in bold.
+
+The content was transcribed from the supplied previous CV. Verify publication metadata, citation metrics, and dates marked `Present` before distribution.
+
 ## Included sections
 
-- Research interests
-- Education
-- Academic appointments
-- Journal articles, conference papers, and preprints
-- Presentations
-- Teaching experience
+- Research overview
+- Academic appointments and education
+- Funding
+- Publications
+- Patents
+- Conference presentations
+- Teaching and supervision
 - Awards and honors
-- Grants and funding
 - Academic service
-- Professional memberships
-- References
