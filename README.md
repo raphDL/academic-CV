@@ -18,7 +18,7 @@ pdflatex -jobname="$jobname" cv.tex
 pdflatex -jobname="$jobname" cv.tex
 ```
 
-The compiled document is written to `CV_Raphael_Ferreira_MMYY.pdf`, using the current UTC month and year. For example, December 2026 produces `CV_Raphael_Ferreira_1226.pdf`. Run pdfLaTeX twice to resolve any cross-references you add.
+The compiled document is written to `CV_Raphael_Ferreira_MMYY.pdf`, using the current UTC month and year. For example, December 2026 produces `CV_Raphael_Ferreira_1226.pdf`. Run pdfLaTeX twice to resolve cross-references such as the automatic publication count.
 
 ## Automatic PDF builds
 
@@ -26,7 +26,9 @@ Every push to `main` that changes `cv.tex` triggers the [Build CV PDF workflow](
 
 ## Maintain the CV
 
-Edit `cv.tex` directly on `main`. In the publications list, `\cofirst` marks co-first authorship and `\cvauthor` formats Raphael Ferreira’s name in bold.
+Edit `cv.tex` directly on `main`. In the publication lists, `\cofirst` marks co-first authorship and `\cvauthor` formats Raphael Ferreira’s name in bold.
+
+Keep `\label{pub:last}` on the final entry of the full Publications list. The Research Overview uses this label to calculate the research-article count automatically. Key Publications is a manually curated shortlist.
 
 The content was transcribed from the supplied previous CV. Verify publication metadata, citation metrics, and dates marked `Present` before distribution.
 
@@ -35,8 +37,10 @@ The content was transcribed from the supplied previous CV. Verify publication me
 - Research overview
 - Academic appointments and education
 - Funding
+- Key publications
 - Publications
 - Conference presentations
-- Teaching and supervision
+- Supervision
+- Teaching
 - Awards and honors
 - Academic service
