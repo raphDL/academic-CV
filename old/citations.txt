@@ -1,0 +1,320 @@
+@article{teixeira2017dynamic,
+  title={Dynamic regulation of fatty acid pools for improved production of fatty alcohols in Saccharomyces cerevisiae},
+  author={Teixeira, Paulo Gon{\c{c}}alves and Ferreira, Raphael and Zhou, Yongjin J and Siewers, Verena and Nielsen, Jens},
+  journal={Microbial cell factories},
+  volume={16},
+  number={1},
+  pages={45},
+  year={2017},
+  publisher={BioMed Central London}
+}
+
+@article{jensen2017transcriptional,
+  title={Transcriptional reprogramming in yeast using dCas9 and combinatorial gRNA strategies},
+  author={Jensen, Emil D and Ferreira, Raphael and Jako{\v{c}}i{\=u}nas, Tadas and Arsovska, Dushica and Zhang, Jie and Ding, Ling and Smith, Justin D and David, Florian and Nielsen, Jens and Jensen, Michael K and others},
+  journal={Microbial cell factories},
+  volume={16},
+  number={1},
+  pages={46},
+  year={2017},
+  publisher={BioMed Central London}
+}
+
+@article{tippmann2017effects,
+  title={Effects of acetoacetyl-CoA synthase expression on production of farnesene in Saccharomyces cerevisiae},
+  author={Tippmann, Stefan and Ferreira, Raphael and Siewers, Verena and Nielsen, Jens and Chen, Yun},
+  journal={Journal of Industrial Microbiology and Biotechnology},
+  volume={44},
+  number={6},
+  pages={911--922},
+  year={2017},
+  publisher={Oxford University Press}
+}
+
+@article{fujishima2015overhang,
+  title={An overhang-based DNA block shuffling method for creating a customized random library},
+  author={Fujishima, Kosuke and Venter, Chris and Wang, Kendrick and Ferreira, Raphael and Rothschild, Lynn J},
+  journal={Scientific Reports},
+  volume={5},
+  number={1},
+  pages={9740},
+  year={2015},
+  publisher={Nature Publishing Group UK London}
+}
+
+@article{ferreira2017exploiting,
+  title={Exploiting off-targeting in guide-RNA s for CRISPR systems for simultaneous editing of multiple genes},
+  author={Ferreira, Raphael and Gatto, Francesco and Nielsen, Jens},
+  journal={FEBS letters},
+  volume={591},
+  number={20},
+  pages={3288--3295},
+  year={2017}
+}
+
+@article{ferreira2018multiplexed,
+  title={Multiplexed CRISPR/Cas9 genome editing and gene regulation using Csy4 in Saccharomyces cerevisiae},
+  author={Ferreira, Raphael and Skrekas, Christos and Nielsen, Jens and David, Florian},
+  journal={ACS synthetic biology},
+  volume={7},
+  number={1},
+  pages={10--15},
+  year={2018},
+  publisher={American Chemical Society}
+}
+
+@article{ferreira2018advancing,
+  title={Advancing biotechnology with CRISPR/Cas9: recent applications and patent landscape},
+  author={Ferreira, Raphael and David, Florian and Nielsen, Jens},
+  journal={Journal of Industrial Microbiology and Biotechnology},
+  volume={45},
+  number={7},
+  pages={467--480},
+  year={2018},
+  publisher={Oxford University Press}
+}
+
+@article{ferreira2018metabolic,
+  title={Metabolic engineering of Saccharomyces cerevisiae for overproduction of triacylglycerols},
+  author={Ferreira, Raphael and Teixeira, Paulo Gon{\c{c}}alves and Gossing, Michael and David, Florian and Siewers, Verena and Nielsen, Jens},
+  journal={Metabolic engineering communications},
+  volume={6},
+  pages={22--27},
+  year={2018},
+  publisher={Elsevier}
+}
+
+@article{ferreira2019tackling,
+  title={Tackling cancer with yeast-based technologies},
+  author={Ferreira, Raphael and Limeta, Angelo and Nielsen, Jens},
+  journal={Trends in biotechnology},
+  volume={37},
+  number={6},
+  pages={592--603},
+  year={2019},
+  publisher={Elsevier}
+}
+
+@article{gatto2020pan,
+  title={Pan-cancer analysis of the metabolic reaction network},
+  author={Gatto, Francesco and Ferreira, Raphael and Nielsen, Jens},
+  journal={Metabolic engineering},
+  volume={57},
+  pages={51--62},
+  year={2020},
+  publisher={Academic Press}
+}
+
+@article{ferreira2019model,
+  title={Model-assisted fine-tuning of central carbon metabolism in yeast through dCas9-based regulation},
+  author={Ferreira, Raphael and Skrekas, Christos and Hedin, Alex and S{\'a}nchez, Benjam{\'\i}n J and Siewers, Verena and Nielsen, Jens and David, Florian},
+  journal={ACS Synthetic Biology},
+  volume={8},
+  number={11},
+  pages={2457--2463},
+  year={2019},
+  publisher={American Chemical Society}
+}
+
+@article{castanon2020crispr,
+  title={CRISPR-mediated biocontainment},
+  author={Castanon, Oscar and Smith, Cory J and Khoshakhlagh, Parastoo and Ferreira, Raphael and G{\"u}ell, Marc and Said, Khaled and Yildiz, Ramazan and Dysart, Matthew and Wang, Stan and Thompson, David and others},
+  journal={bioRxiv},
+  pages={2020--02},
+  year={2020},
+  publisher={Cold Spring Harbor Laboratory}
+}
+
+@article{lau2020dissecting,
+  title={Dissecting cell-type-specific metabolism in pancreatic ductal adenocarcinoma},
+  author={Lau, Allison N and Li, Zhaoqi and Danai, Laura V and Westermark, Anna M and Darnell, Alicia M and Ferreira, Raphael and Gocheva, Vasilena and Sivanand, Sharanya and Lien, Evan C and Sapp, Kiera M and others},
+  journal={Elife},
+  volume={9},
+  pages={e56782},
+  year={2020},
+  publisher={eLife Sciences Publications, Ltd}
+}
+
+@article{robinson2020atlas,
+  title={An atlas of human metabolism},
+  author={Robinson, Jonathan L and Kocaba{\c{s}}, P{\i}nar and Wang, Hao and Cholley, Pierre-Etienne and Cook, Daniel and Nilsson, Avlant and Anton, Mihail and Ferreira, Raphael and Domenzain, Iv{\'a}n and Billa, Virinchi and others},
+  journal={Science signaling},
+  volume={13},
+  number={624},
+  pages={eaaz1482},
+  year={2020},
+  publisher={American Association for the Advancement of Science}
+}
+
+@article{smith2020enabling,
+  title={Enabling large-scale genome editing at repetitive elements by reducing DNA nicking},
+  author={Smith, Cory J and Castanon, Oscar and Said, Khaled and Volf, Verena and Khoshakhlagh, Parastoo and Hornick, Amanda and Ferreira, Raphael and Wu, Chun-Ting and G{\"u}ell, Marc and Garg, Shilpa and others},
+  journal={Nucleic acids research},
+  volume={48},
+  number={9},
+  pages={5183--5195},
+  year={2020},
+  publisher={Oxford University Press}
+}
+
+@article{robinson2021anomalous,
+  title={Anomalous COVID-19 tests hinder researchers},
+  author={Robinson-McCarthy, Lindsey R and Mijalis, Alexander J and Filsinger, Gabriel T and De Puig, Helena and Donghia, Nina M and Schaus, Thomas E and Rasmussen, Robert A and Ferreira, Raphael and Lunshof, Jeantine E and Chao, George and others},
+  journal={Science},
+  volume={371},
+  number={6526},
+  pages={244--245},
+  year={2021},
+  publisher={American Association for the Advancement of Science}
+}
+
+@article{luengo2021increased,
+  title={Increased demand for NAD+ relative to ATP drives aerobic glycolysis},
+  author={Luengo, Alba and Li, Zhaoqi and Gui, Dan Y and Sullivan, Lucas B and Zagorulya, Maria and Do, Brian T and Ferreira, Raphael and Naamati, Adi and Ali, Ahmed and Lewis, Caroline A and others},
+  journal={Molecular cell},
+  volume={81},
+  number={4},
+  pages={691--707},
+  year={2021},
+  publisher={Elsevier}
+}
+
+@article{ferraro2021fatty,
+  title={Fatty acid synthesis is required for breast cancer brain metastasis},
+  author={Ferraro, Gino B and Ali, Ahmed and Luengo, Alba and Kodack, David P and Deik, Amy and Abbott, Keene L and Bezwada, Divya and Blanc, Landry and Prideaux, Brendan and Jin, Xin and others},
+  journal={Nature cancer},
+  volume={2},
+  number={4},
+  pages={414--428},
+  year={2021},
+  publisher={Nature Publishing Group US New York}
+}
+
+@article{bergenholm2021rational,
+  title={Rational gRNA design based on transcription factor binding data},
+  author={Bergenholm, David and Dabirian, Yasaman and Ferreira, Raphael and Siewers, Verena and David, Florian and Nielsen, Jens},
+  journal={Synthetic Biology},
+  volume={6},
+  number={1},
+  pages={ysab014},
+  year={2021},
+  publisher={Oxford University Press UK}
+}
+
+@article{robinson2021laboratory,
+  title={Laboratory-generated DNA can cause anomalous pathogen diagnostic test results},
+  author={Robinson-McCarthy, Lindsey R and Mijalis, Alexander J and Filsinger, Gabriel T and De Puig, Helena and Donghia, Nina M and Schaus, Thomas E and Rasmussen, Robert A and Ferreira, Raphael and Lunshof, Jeantine E and Chao, George and others},
+  journal={Microbiology Spectrum},
+  volume={9},
+  number={2},
+  pages={e00313--21},
+  year={2021},
+  publisher={American Society for Microbiology 1752 N St., NW, Washington, DC}
+}
+
+@incollection{skrekas2022fluorescence,
+  title={Fluorescence-activated cell sorting as a tool for recombinant strain screening},
+  author={Skrekas, Christos and Ferreira, Raphael and David, Florian},
+  booktitle={Yeast Metabolic Engineering: Methods and Protocols},
+  pages={39--57},
+  year={2022},
+  publisher={Springer US New York, NY}
+}
+
+@article{do2024nucleotide,
+  title={Nucleotide depletion promotes cell fate transitions by inducing DNA replication stress},
+  author={Do, Brian T and Hsu, Peggy P and Vermeulen, Sidney Y and Wang, Zhishan and Hirz, Taghreed and Abbott, Keene L and Aziz, Najihah and Replogle, Joseph M and Bjelosevic, Stefan and Paolino, Jonathan and others},
+  journal={Developmental cell},
+  volume={59},
+  number={16},
+  pages={2203--2221},
+  year={2024},
+  publisher={Elsevier}
+}
+
+@article{abbott2023screening,
+  title={Screening in serum-derived medium reveals differential response to compounds targeting metabolism},
+  author={Abbott, Keene L and Ali, Ahmed and Casalena, Dominick and Do, Brian T and Ferreira, Raphael and Cheah, Jaime H and Soule, Christian K and Deik, Amy and Kunchok, Tenzin and Schmidt, Daniel R and others},
+  journal={Cell chemical biology},
+  volume={30},
+  number={9},
+  pages={1156--1168},
+  year={2023},
+  publisher={Elsevier}
+}
+
+@article{ferreira2023biosensor,
+  title={Biosensor-Assisted Laboratory Evolution of Malonyl-CoA production in Saccharomyces cerevisiae},
+  author={Ferreira, Raphael and Hedin, Karl Alex and Nielsen, Jens and David, Florian},
+  journal={bioRxiv},
+  pages={2023--07},
+  year={2023},
+  publisher={Cold Spring Harbor Laboratory}
+}
+
+@article{riedmayr2023mrna,
+  title={mRNA trans-splicing dual AAV vectors for (epi) genome editing and gene therapy},
+  author={Riedmayr, Lisa Maria and Hinrichsmeyer, Klara Sonnie and Thalhammer, Stefan Bernhard and Mittas, David Manuel and Karguth, Nina and Otify, Dina Yehia and B{\"o}hm, Sybille and Weber, Valentin Johannes and Bartoschek, Michael David and Splith, Victoria and others},
+  journal={Nature Communications},
+  volume={14},
+  number={1},
+  pages={6578},
+  year={2023},
+  publisher={Nature Publishing Group UK London}
+}
+
+@article{koeppel2025randomizing,
+  title={Randomizing the human genome by engineering recombination between repeat elements},
+  author={Koeppel, Jonas and Ferreira, Raphael and Vanderstichele, Thomas and Riedmayr, Lisa Maria and Peets, Elin Madli and Girling, Gareth and Weller, Juliane and Murat, Pierre and Liberante, Fabio Giuseppe and Ellis, Tom and others},
+  journal={Science},
+  volume={387},
+  number={6733},
+  pages={eado3979},
+  year={2025},
+  publisher={American Association for the Advancement of Science}
+}
+
+@article{abbott2024site,
+  title={Site of breast cancer metastasis is independent of single nutrient levels},
+  author={Abbott, Keene L and Subudhi, Sonu and Ferreira, Raphael and G{\"u}ltekin, Yeti{\c{s}} and Steinbuch, Sophie C and Munim, Muhammad Bin and Honeder, Sophie E and Kumar, Ashwin S and Ramesh, Diya L and Wu, Michelle and others},
+  journal={bioRxiv},
+  year={2024}
+}
+
+@article{mahas2025programmable,
+  title={Programmable Nucleic Acid Sensing in Human Cells Using Circularizable ssDNA},
+  author={Mahas, Ahmed and Ferreira, Raphael and Riedmayr, Lisa M and Church, George M},
+  journal={bioRxiv},
+  pages={2025--03},
+  year={2025},
+  publisher={Cold Spring Harbor Laboratory}
+}
+
+@article{perrotta2025engineered,
+  title={Engineered base editors with reduced bystander editing through directed evolution},
+  author={Perrotta, Ramiro M and Vinke, Svenja and Ferreira, Rapha{\"e}l and Moret, Micha{\"e}l and Mahas, Ahmed and Chiappino-Pepe, Anush and Riedmayr, Lisa M and Mehra, Anna-Th{\'e}r{\`e}se and Lehmann, Louisa S and Church, George M},
+  journal={Nature Biotechnology},
+  pages={1--10},
+  year={2025},
+  publisher={Nature Publishing Group US New York}
+}
+
+@article{ferreira2018redirection,
+  title={Redirection of lipid flux toward phospholipids in yeast increases fatty acid turnover and secretion},
+  author={Ferreira, Raphael and Teixeira, Paulo Gon{\c{c}}alves and Siewers, Verena and Nielsen, Jens},
+  journal={Proceedings of the National Academy of Sciences},
+  volume={115},
+  number={6},
+  pages={1262--1267},
+  year={2018},
+  publisher={National Academy of Sciences}
+}
+
+@article{abbott2026nutrient,
+  title={Nutrient requirements of organ-specific metastasis in breast cancer},
+  author={Abbott, Keene L and Subudhi, Sonu and Ferreira, Raphael and G{\"u}ltekin, Yeti{\c{s}} and Steinbuch, Sophie C and Munim, Muhammad Bin and Ramesh, Diya L and Honeder, Sophie E and Kumar, Ashwin S and Wu, Michelle and others},
+  journal={Nature},
+  pages={1--10},
+  year={2026},
+  publisher={Nature Publishing Group UK London}
+}

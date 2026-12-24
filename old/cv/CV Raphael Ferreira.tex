@@ -1,0 +1,76 @@
+% !TEX program = pdflatex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[a4paper,margin=1.6cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{multicol}
+\usepackage{xcolor}
+
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue}
+
+% ---------- Section styling ----------
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\titlerule]
+\titlespacing*{\section}{0pt}{0.8em}{0.4em}
+
+% ---------- Tight lists ----------
+\setlist[itemize]{nosep,leftmargin=*,topsep=0.2em}
+\setlist[enumerate]{nosep,leftmargin=*,topsep=0.2em}
+
+% ---------- Simple CV helpers ----------
+\newcommand{\cvsection}[1]{\section*{#1}}
+\newcommand{\cventry}[4]{%
+{\raggedright
+\noindent\textbf{#1} --- #2\\
+\textit{#4}\\
+\textit{#3}\\[-0.2em]
+\par}
+}
+\newcommand{\cvsubentry}[2]{\noindent\textbf{#1}: #2\\}
+
+\pagenumbering{gobble}
+
+\begin{document}
+
+\input{sections/header}
+
+\cvsection{Bibliography overview}
+\input{sections/bibliography_overview}
+
+\cvsection{Positions}
+\input{sections/positions}
+
+\cvsection{Education}
+\input{sections/education}
+
+\cvsection{Key publications}
+\input{sections/key_publications}
+
+\cvsection{Funding}
+\input{sections/funding}
+
+\cvsection{Supervision}
+\input{sections/supervision}
+
+\cvsection{Teaching}
+\input{sections/teaching}
+
+\cvsection{Publications}
+\input{sections/publications}
+
+\cvsection{Conference}
+\input{sections/conference}
+
+\cvsection{Awards}
+\input{sections/awards}
+
+\cvsection{Other}
+\input{sections/other}
+
+\end{document}
